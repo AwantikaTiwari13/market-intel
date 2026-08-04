@@ -1,0 +1,25 @@
+# Market Intelligence Pipeline — dependencies
+
+# --- Acquisition + core I/O ---
+twscrape>=0.17          # X internal-GraphQL scraper (multi-account, rate-limit aware)
+pyarrow>=16.0           # Parquet schema + streaming writes
+polars>=1.0             # fast dataframe engine used across all stages
+python-dotenv>=1.0
+
+# --- Stage 1: preprocessing ---
+nltk==3.8.1               # TweetTokenizer (no corpora download required)
+emoji>=2.12             # grapheme-aware emoji extraction + demojize
+
+# --- Stage 2: feature engineering ---
+scikit-learn>=1.3       # TfidfVectorizer
+numpy>=1.24             # matrix ops (also used by Stage 4 bootstrap)
+scipy>=1.10             # sparse matrix handling
+
+# --- Stage 3: sentiment ---
+vaderSentiment>=3.3.2   # base sentiment engine (bundled lexicon, no download)
+
+# --- Stage 5: visualization ---
+matplotlib>=3.7         # publication-quality figures (no seaborn)
+
+# --- Testing ---
+pytest>=8.0

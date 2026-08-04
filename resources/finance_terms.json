@@ -1,0 +1,47 @@
+{
+  "version": "1.0.0",
+  "description": "Finance-term protection + canonicalization for Stage 1 preprocessing. Protect = never split/removed; aliases = variant -> canonical; ticker_aliases = symbol/word -> canonical instrument; hashtag_vocab = greedy split dictionary for concatenated lowercase hashtags. Polarity/scoring is deferred to Stage 3.",
+  "protected_terms": [
+    "CE", "PE", "FNO", "SL", "TSL", "CMP", "BTST", "STBT", "MIS", "CNC", "OI",
+    "PCR", "ATH", "ATL", "VWAP", "EMA", "SMA", "WMA", "DMA", "RSI", "MACD",
+    "ADX", "ATR", "ROC", "SAR", "VIX", "LTP", "TGT", "IV", "ITM", "OTM", "ATM",
+    "IPO", "FPO", "QIP", "OFS", "FII", "DII", "NSE", "BSE", "SGX", "MTF",
+    "EPS", "PAT", "ROE", "ROCE", "YOY", "QOQ", "STT", "DP", "GTT", "SIP"
+  ],
+  "aliases": {
+    "F&O": "FNO",
+    "F&0": "FNO",
+    "FnO": "FNO",
+    "FandO": "FNO",
+    "C.E": "CE",
+    "P.E": "PE",
+    "S.L": "SL",
+    "O.I": "OI",
+    "B.T.S.T": "BTST",
+    "V.WAP": "VWAP",
+    "A.T.H": "ATH",
+    "A.T.L": "ATL"
+  },
+  "ticker_aliases": {
+    "bnf": "BANKNIFTY",
+    "banknifty": "BANKNIFTY",
+    "niftybank": "BANKNIFTY",
+    "nifty50": "NIFTY",
+    "nifty": "NIFTY",
+    "finnifty": "FINNIFTY",
+    "midcpnifty": "MIDCPNIFTY",
+    "sensex": "SENSEX",
+    "bankex": "BANKEX"
+  },
+  "hashtag_vocab": [
+    "bank", "nifty", "fin", "sensex", "bankex", "midcap", "smallcap", "largecap",
+    "stock", "stocks", "share", "shares", "market", "equity", "index", "sector",
+    "option", "options", "future", "futures", "fno", "call", "put", "expiry",
+    "swing", "day", "intraday", "positional", "scalping", "trade", "trading",
+    "trader", "price", "action", "technical", "analysis", "chart", "pattern",
+    "breakout", "support", "resistance", "target", "trend", "momentum",
+    "buy", "sell", "long", "short", "bull", "bear", "gap", "up", "down",
+    "watch", "to", "tips", "alert", "news", "live", "weekly", "monthly",
+    "nse", "bse", "cash", "money", "profit", "loss", "invest", "investing"
+  ]
+}
